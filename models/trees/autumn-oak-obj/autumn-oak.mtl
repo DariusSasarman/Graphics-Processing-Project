@@ -1,0 +1,56 @@
+# Materials for autumn-oak.obj
+
+newmtl Oak_Bark
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 2.5
+Pr 0.95
+Pm 0
+illum 2
+map_Kd autumn-oak-oakBark.jpg
+map_Bump -bm 1 autumn-oak-oakBark_normal.jpg
+
+newmtl Oak_Russet
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd autumn-oak-oakRusset.png
+map_d autumn-oak-oakRusset.png
+
+newmtl Oak_Gold
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd autumn-oak-oakGold.png
+map_d autumn-oak-oakGold.png
+
+newmtl Fallen_Gold
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 48.4
+Pr 0.78
+Pm 0
+illum 2
+map_Kd autumn-oak-fGold.png
+map_d autumn-oak-fGold.png
+
+newmtl Fallen_Brown
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 48.4
+Pr 0.78
+Pm 0
+illum 2
+map_Kd autumn-oak-fBrown.png
+map_d autumn-oak-fBrown.png

@@ -1,0 +1,56 @@
+# Materials for autumn-horse-chestnut.obj
+
+newmtl Chestnut_Bark
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 2.5
+Pr 0.95
+Pm 0
+illum 2
+map_Kd autumn-horse-chestnut-chestnutBark.jpg
+map_Bump -bm 1 autumn-horse-chestnut-chestnutBark_normal.jpg
+
+newmtl Chestnut_Brown
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd autumn-horse-chestnut-chestnutBrown.png
+map_d autumn-horse-chestnut-chestnutBrown.png
+
+newmtl Chestnut_Yellow
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd autumn-horse-chestnut-chestnutYellow.png
+map_d autumn-horse-chestnut-chestnutYellow.png
+
+newmtl Fallen_Gold
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 48.4
+Pr 0.78
+Pm 0
+illum 2
+map_Kd autumn-horse-chestnut-fGold.png
+map_d autumn-horse-chestnut-fGold.png
+
+newmtl Fallen_Brown
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 48.4
+Pr 0.78
+Pm 0
+illum 2
+map_Kd autumn-horse-chestnut-fBrown.png
+map_d autumn-horse-chestnut-fBrown.png

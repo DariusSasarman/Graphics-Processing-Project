@@ -1,0 +1,41 @@
+# Materials for victorian-gas-lamp.obj
+
+newmtl Brass
+Kd 0.7843 0.6275 0.3137
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 490
+Pr 0.3
+Pm 1
+illum 2
+
+newmtl Iron_Black
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 250
+Pr 0.5
+Pm 0.4
+illum 2
+map_Kd victorian-gas-lamp-iron.jpg
+map_Bump -bm 1 victorian-gas-lamp-iron_normal.jpg
+
+newmtl Lamp_Warm
+Kd 1 0.902 0.6902
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 490
+Pr 0.3
+Pm 0
+Ke 1 0.7686 0.4157
+illum 2
+
+newmtl Glass
+Kd 0.9333 0.9569 0.9647
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 940.9
+Pr 0.03
+Pm 0
+d 0.16
+illum 2

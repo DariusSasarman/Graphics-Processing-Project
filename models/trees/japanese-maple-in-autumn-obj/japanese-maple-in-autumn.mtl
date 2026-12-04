@@ -1,0 +1,45 @@
+# Materials for japanese-maple-in-autumn.obj
+
+newmtl Maple_Bark
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 90
+Pr 0.7
+Pm 0
+illum 2
+map_Kd japanese-maple-in-autumn-jmBark.jpg
+map_Bump -bm 1 japanese-maple-in-autumn-jmBark_normal.jpg
+
+newmtl Jmaple_Crimson
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd japanese-maple-in-autumn-jmCrimson.png
+map_d japanese-maple-in-autumn-jmCrimson.png
+
+newmtl Jmaple_Red
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd japanese-maple-in-autumn-jmRed.png
+map_d japanese-maple-in-autumn-jmRed.png
+
+newmtl Fallen_Red
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 48.4
+Pr 0.78
+Pm 0
+illum 2
+map_Kd japanese-maple-in-autumn-fRed.png
+map_d japanese-maple-in-autumn-fRed.png

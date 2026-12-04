@@ -1,0 +1,34 @@
+# Materials for autumn-beech.obj
+
+newmtl Beech_Bark
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 90
+Pr 0.7
+Pm 0
+illum 2
+map_Kd autumn-beech-beechBark.jpg
+map_Bump -bm 1 autumn-beech-beechBark_normal.jpg
+
+newmtl Beech_Copper
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd autumn-beech-beechCopper.png
+map_d autumn-beech-beechCopper.png
+
+newmtl Beech_Amber
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd autumn-beech-beechAmber.png
+map_d autumn-beech-beechAmber.png

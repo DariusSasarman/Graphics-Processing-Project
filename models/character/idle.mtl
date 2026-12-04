@@ -1,0 +1,200 @@
+# Blender 5.3.0 MTL File: 'None'
+# www.blender.org
+
+newmtl AvatarBody
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd textures/jameshands.png
+map_d textures/jameshands.png
+map_Bump -bm 1.000000 textures/AvatarBodyMale_Normal1_1K.jpeg
+
+newmtl AvatarEyelashes.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.000000 0.000000 0.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+
+newmtl AvatarHead.001
+Ns 3.650934
+Ka 0.752266 0.752266 0.752266
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd textures/jameshead.jpeg
+map_Bump -bm 1.000000 textures/AvatarHeadMale_Normal1_1K.jpeg
+
+newmtl AvatarLeftEyeball
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd textures/AvatarEyes_Color_512.jpeg
+map_Bump -bm 1.000000 textures/AvatarEyes_Normal_512.jpeg
+
+newmtl AvatarTeethLower.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd textures/AvatarTeeth_Color_1K.jpeg
+map_Bump -bm 1.000000 textures/AvatarTeeth_Normal1_1K.jpeg
+
+newmtl AvatarTeethUpper.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd textures/AvatarTeeth_Color_1K.jpeg
+map_Bump -bm 1.000000 textures/AvatarTeeth_Normal1_1K.jpeg
+
+newmtl Material.018
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+
+newmtl Material.032
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd textures/jameshair.png
+map_d textures/jameshair.png
+map_Bump -bm 1.000000 textures/c_am_daigo_hair_tn.png
+
+newmtl Material.033
+Ns 18.482849
+Ka 0.410876 0.410876 0.410876
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd textures/c_am_daigo_shoes_di.png
+map_d textures/c_am_daigo_shoes_di.png
+
+newmtl Material.034
+Ns 9.640751
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/c_com_color_rd_18.png
+
+newmtl Material.041
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/shoeloop.jpeg
+
+newmtl Material.042
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/shoeloop.jpeg
+
+newmtl Material.043
+Ns 18.482849
+Ka 0.410876 0.410876 0.410876
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 1
+map_Kd textures/c_am_daigo_shoes_di.png
+map_d textures/c_am_daigo_shoes_di.png
+
+newmtl Material.044
+Ns 9.640751
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/c_com_color_rd_18.png
+
+newmtl Material.045
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+
+newmtl Material.046
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/shoeloop.jpeg
+
+newmtl Material.047
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd textures/shoeloop.jpeg
+
+newmtl Model001_Material002.001
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+map_Kd textures/js_shirt.001.png
+illum 2
+
+newmtl Torso
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+map_Kd textures/jamesjacket_-_Copy.png
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl outfit_bottom.002
+Ns 0.000000
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd textures/jamespants.jpeg
+map_Bump -bm 1.000000 textures/jeans_AZAT_Normal_1K.jpeg

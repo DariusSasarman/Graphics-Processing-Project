@@ -1,0 +1,56 @@
+# Materials for sweetgum-in-autumn.obj
+
+newmtl Sweetgum_Bark
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 2.5
+Pr 0.95
+Pm 0
+illum 2
+map_Kd sweetgum-in-autumn-gumBark.jpg
+map_Bump -bm 1 sweetgum-in-autumn-gumBark_normal.jpg
+
+newmtl Sweetgum_Purple
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd sweetgum-in-autumn-gumPurple.png
+map_d sweetgum-in-autumn-gumPurple.png
+
+newmtl Sweetgum_Red
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd sweetgum-in-autumn-gumRed.png
+map_d sweetgum-in-autumn-gumRed.png
+
+newmtl Sweetgum_Orange
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd sweetgum-in-autumn-gumOrange.png
+map_d sweetgum-in-autumn-gumOrange.png
+
+newmtl Sweetgum_Yellow
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd sweetgum-in-autumn-gumYellow.png
+map_d sweetgum-in-autumn-gumYellow.png

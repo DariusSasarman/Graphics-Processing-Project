@@ -1,0 +1,23 @@
+# Materials for autumn-lime-tree.obj
+
+newmtl Lime_Bark
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 6.4
+Pr 0.92
+Pm 0
+illum 2
+map_Kd autumn-lime-tree-limeBark.jpg
+map_Bump -bm 1 autumn-lime-tree-limeBark_normal.jpg
+
+newmtl Lime_Yellow
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd autumn-lime-tree-limeYellow.png
+map_d autumn-lime-tree-limeYellow.png

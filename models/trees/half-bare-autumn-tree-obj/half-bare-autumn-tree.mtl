@@ -1,0 +1,56 @@
+# Materials for half-bare-autumn-tree.obj
+
+newmtl Bare_Bark
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 2.5
+Pr 0.95
+Pm 0
+illum 2
+map_Kd half-bare-autumn-tree-bareBark.jpg
+map_Bump -bm 1 half-bare-autumn-tree-bareBark_normal.jpg
+
+newmtl Bare_Leaves
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 78.4
+Pr 0.72
+Pm 0
+illum 2
+map_Kd half-bare-autumn-tree-bareLeaves.png
+map_d half-bare-autumn-tree-bareLeaves.png
+
+newmtl Fallen_Red
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 48.4
+Pr 0.78
+Pm 0
+illum 2
+map_Kd half-bare-autumn-tree-fRed.png
+map_d half-bare-autumn-tree-fRed.png
+
+newmtl Fallen_Gold
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 48.4
+Pr 0.78
+Pm 0
+illum 2
+map_Kd half-bare-autumn-tree-fGold.png
+map_d half-bare-autumn-tree-fGold.png
+
+newmtl Fallen_Brown
+Kd 1 1 1
+Ka 0 0 0
+Ks 0.5 0.5 0.5
+Ns 48.4
+Pr 0.78
+Pm 0
+illum 2
+map_Kd half-bare-autumn-tree-fBrown.png
+map_d half-bare-autumn-tree-fBrown.png
