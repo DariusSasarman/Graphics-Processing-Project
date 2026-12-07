@@ -495,7 +495,7 @@ void renderCharacter(gps::Shader shader, bool advanceAnimation = true) {
 	if (glm::length(dir) > 1e-4f) {
 		float target = atan2(dir.x, dir.z) + MODEL_YAW_OFFSET;
 		float diff = atan2(sin(target - characterFacingAngle), cos(target - characterFacingAngle));
-		characterFacingAngle += diff * std::min(1.0f, TURN_SPEED * (float)deltaTime);
+			characterFacingAngle += diff * std::min(1.0f, TURN_SPEED * (float)deltaTime);
 	}
 
 	glm::vec3 cam = myCamera.getPosition();
