@@ -53,7 +53,7 @@ namespace gps {
 
         }
 
-        float clampedX = std::clamp(cameraPosition.x, -400.0f, 400.0f);
+        float clampedX = std::clamp(cameraPosition.x, 10.0f, 140.0f);
         float correction = clampedX - cameraPosition.x;
         cameraPosition.x += correction;
         cameraTarget.x   += correction;
